@@ -1,0 +1,54 @@
+{
+  "window_seconds": 5,
+  "z_threshold": 6,
+  "events": [
+    {
+      "type": "SYN flood",
+      "start": 120,
+      "end": 200,
+      "peak_pps": 817,
+      "packets": 61131,
+      "unique_ips": 3623,
+      "top_sources": {
+        "195.58.136.197": 5,
+        "192.168.1.72": 4,
+        "192.168.1.167": 4
+      }
+    },
+    {
+      "type": "UDP flood",
+      "start": 300,
+      "end": 360,
+      "peak_pps": 782,
+      "packets": 41730,
+      "unique_ips": 3684,
+      "top_sources": {
+        "192.168.1.190": 3,
+        "192.168.1.130": 3,
+        "29.30.117.18": 2
+      }
+    },
+    {
+      "type": "HTTP flood (мало IP, много запросов)",
+      "start": 450,
+      "end": 520,
+      "peak_pps": 398,
+      "packets": 25471,
+      "unique_ips": 103,
+      "top_sources": {
+        "56.163.97.96": 239,
+        "114.13.191.8": 232,
+        "58.112.34.4": 231
+      }
+    }
+  ],
+  "metrics": {
+    "TP": 42,
+    "FP": 0,
+    "FN": 1,
+    "TN": 77,
+    "precision": 1.0,
+    "recall": 0.977,
+    "f1": 0.988
+  }
+}
